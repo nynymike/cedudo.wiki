@@ -1,4 +1,5 @@
-<img alt="gopher-dove-narwhal" src="https://github.com/user-attachments/assets/304be9b9-f6b0-4f25-b69d-3133abffb185" />
+
+<img alt="runtime-pipelines" src="https://github.com/user-attachments/assets/d35302d3-d15b-40e2-a202-39cb8a7629e1" />
 
 ### Evidence Is the New Runtime Stream
 
