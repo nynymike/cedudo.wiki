@@ -1,4 +1,4 @@
-<img width="1733" height="908" alt="gopher-dove-narwhal" src="https://github.com/user-attachments/assets/304be9b9-f6b0-4f25-b69d-3133abffb185" />
+<img alt="gopher-dove-narwhal" src="https://github.com/user-attachments/assets/304be9b9-f6b0-4f25-b69d-3133abffb185" />
 
 ### Evidence Is the New Runtime Stream
 
