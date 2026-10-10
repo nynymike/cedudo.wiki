@@ -18,7 +18,7 @@
 8. Go back to Policy Designer and select `cedudo-policy-store`, it's empty so you should see a message that says "No data found."
 
 9. Now we're going to **Import** our `cedudo.cjar` file from the filesystem.  After which, you should see this: 
-<alt="image" src="https://github.com/user-attachments/assets/b4bf17bb-9edb-49d4-ad41-257ef61fdb35" />
+<img alt="image" src="https://github.com/user-attachments/assets/b4bf17bb-9edb-49d4-ad41-257ef61fdb35" />
 
 10. Click on the little green arrow to view the policy store. Note the tabs for "Schema", "Policies", "Trusted Issuers" and "Default Entities". 
 
