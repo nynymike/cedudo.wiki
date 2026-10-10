@@ -1,13 +1,13 @@
-1. Create repo in your personal Github called `cedudo-policy-store`
+1. Create repo in your personal GitHub called `cedudo-policy-store`
 2. Login to Agama Lab https://cloud.gluu.org/agama-lab with your Github identity
 3. Use left navigation to open **Policy Designer**
 <img alt="image" src="https://github.com/user-attachments/assets/157b7730-99c3-4a00-8f44-120662619a13" />
-
 4. Click on **Change Repository** 
 <img  alt="image" src="https://github.com/user-attachments/assets/c8948916-9754-4df2-a65b-83705f8e5790" />
-
-5. AgamaLab does not have permission to see the `cedudo-policy-store` repo. To give it access, you need to click on **Manage on Github**
+5. AgamaLab does not have permission to see the `cedudo-policy-store` repo. To give it access, you need to click on **Manage on Github**. Note: Github will re-authenticate here. 
 <img  alt="image" src="https://github.com/user-attachments/assets/5554a234-9bd8-4a87-902b-db6ffc4228fd" />
+6. Scroll down to "Repository Access"
+<img width="1021" height="728" alt="image" src="https://github.com/user-attachments/assets/0bcb2df8-a091-4ad8-8e2b-cb8dbb354955" />
+7. Select `cedudo-policy-store`
+<img width="1021" height="555" alt="image" src="https://github.com/user-attachments/assets/45754911-e29e-4029-baef-565a17b5bca8" />. Once done, you can close that GitHub window.
 
-
-6. 
