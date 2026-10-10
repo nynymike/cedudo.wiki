@@ -5,7 +5,7 @@
 
 4. Click on **Change Repository** 
 <img  alt="image" src="https://github.com/user-attachments/assets/c8948916-9754-4df2-a65b-83705f8e5790" />
-5. AgamaLab does not have permission to see the `cedudo-policy-store` repo. To give it access, you need to click on **Manage on GitHub**. Note: GitHub will re-authenticate here. 
+5. AgamaLab does not have permission to see the `cedudo-policy-store` repo. To give it access, you need to click on "Manage on GitHub". Note: GitHub will re-authenticate here. 
 <img  alt="image" src="https://github.com/user-attachments/assets/5554a234-9bd8-4a87-902b-db6ffc4228fd" />
 6. Scroll down to "Repository Access"
 <img alt="image" src="https://github.com/user-attachments/assets/0bcb2df8-a091-4ad8-8e2b-cb8dbb354955" />
