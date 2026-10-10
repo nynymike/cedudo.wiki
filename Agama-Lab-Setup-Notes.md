@@ -13,5 +13,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/0bcb2df8-a091-4ad8-8e2b-cb8dbb354955" />
 
 7. Select `cedudo-policy-store`
-<img  alt="image" src="https://github.com/user-attachments/assets/45754911-e29e-4029-baef-565a17b5bca8" />. Once done, you can close that GitHub window.
+<img  alt="image" src="https://github.com/user-attachments/assets/45754911-e29e-4029-baef-565a17b5bca8" /> Once done, you can close that GitHub window.
+
+8. Go back to Policy Designer and select `cedudo-policy-store`, it's empty so you should see a message that says "No data found."
 
