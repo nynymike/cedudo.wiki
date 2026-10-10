@@ -22,7 +22,7 @@
 
 10. Click on the little green arrow to view the policy store. Note the tabs for "Schema", "Policies", "Trusted Issuers" and "Default Entities". 
 
-<alt="image" src="https://github.com/user-attachments/assets/68e93563-fc7c-4fd5-9c10-50ce91878971" />
+<img alt="image" src="https://github.com/user-attachments/assets/68e93563-fc7c-4fd5-9c10-50ce91878971" />
 
 
 
