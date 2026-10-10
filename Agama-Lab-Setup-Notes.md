@@ -17,3 +17,4 @@
 
 8. Go back to Policy Designer and select `cedudo-policy-store`, it's empty so you should see a message that says "No data found."
 
+9. Now we're going to **Import** our `cedudo.cjar` file from the filesystem. 
